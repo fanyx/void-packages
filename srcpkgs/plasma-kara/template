@@ -1,0 +1,16 @@
+# Template file for 'plasma-kara'
+pkgname=plasma-kara
+version=1.1.0
+revision=1
+build_style=cmake
+hostmakedepends="qt6-base gettext"
+makedepends="extra-cmake-modules qt6-base-devel qt6-declarative-devel kf6-ki18n-devel
+ kf6-kservice-devel kf6-kwindowsystem-devel libplasma-devel kf6-kirigami-devel
+ plasma-activities-devel kwin-devel plasma-workspace-devel"
+depends=""
+short_desc="KDE Plasma Pager Applet"
+maintainer="Hendrik Boll <fanyx@posteo.net>"
+license="GPL-3.0-or-later"
+homepage="https://github.com/dhruv8sh/kara"
+distfiles="https://github.com/dhruv8sh/kara/archive/v${version}.tar.gz"
+checksum=36fde84ad0f6a984f030b057cfa515cd0e0adc83ecaf50763a77cb2efee17aa2
