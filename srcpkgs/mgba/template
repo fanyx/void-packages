@@ -1,7 +1,7 @@
 # Template file for 'mgba'
 pkgname=mgba
 version=0.11.0
-revision=1
+revision=2
 build_style=cmake
 configure_args="-DBUILD_LIBRETRO=ON"
 hostmakedepends="pkg-config desktop-file-utils qt6-base qt6-tools"
